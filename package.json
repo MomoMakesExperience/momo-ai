@@ -1,0 +1,26 @@
+{
+  "name": "momo-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "pdf-parse": "^1.1.1",
+    "@anthropic-ai/sdk": "^0.24.3",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1",
+    "formidable": "^3.5.1",
+    "pdfmake": "^0.2.10"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  }
+}
